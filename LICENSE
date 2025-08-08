@@ -1,4 +1,10 @@
-                    GNU AFFERO GENERAL PUBLIC LICENSE
+## License
+This project is licensed under the [GNU (A)GPL v3.0 or later].
+You are free to use, modify, and redistribute. If you distribute a modified version
+(or provide it as a network service under AGPL), you must make the complete
+corresponding source code available to the recipients under the same license.
+
+GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
